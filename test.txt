@@ -1,0 +1,7 @@
+#!/bin/bash
+
+
+mkdir -p  ~/.local/bin/
+echo '#!/bin/bash' > ~/.local/bin/ls
+echo 'lsd' >>  ~/.local/bin/ls
+chmod +x  ~/.local/bin/ls
